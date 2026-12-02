@@ -1,18 +1,10 @@
-# Build
-build/
-cmake-build-*/
-compile_commands.json
+# Python
+.venv/
+__pycache__/
 
 # Editors
 .vscode/
 .idea/
-.cache/
 
 # Program output
-results/*
-!results/README.md
-
-# Python prototype
-prototype/.venv/
-prototype/out/
-__pycache__/
+out/
